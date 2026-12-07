@@ -1,23 +1,23 @@
+import '@bun-win32/core'
+import Mfplat from '@bun-win32/mfplat'
+import {runText, type CharTerm, type RGB} from '@bun-win32/terminal'
+import {FFIType, dlopen} from 'bun:ffi'
 import {
-	createAudioSource,
-	closeWinmm,
 	closeMfreadwrite as closeAudioMfreadwrite,
+	closeWinmm,
+	createAudioSource,
 } from './player/AudioPlayer'
+import {renderFrame} from './player/Renderer'
 import {
-	createVideoSource,
 	closeMfreadwrite as closeVideoMfreadwrite,
+	createVideoSource,
 } from './player/VideoPlayer'
 import {
+	downloadVideo,
 	isDownloadableUrl,
 	searchYouTube,
-	downloadVideo,
 } from './services/YouTubeService'
-import {runText, type CharTerm, type RGB} from '@bun-win32/terminal'
 import type {AudioSource, PlaybackMode} from './types'
-import {renderFrame} from './player/Renderer'
-import {FFIType, dlopen} from 'bun:ffi'
-import Mfplat from '@bun-win32/mfplat'
-import '@bun-win32/core'
 
 const COINIT_APARTMENTTHREADED = 0x2
 const MF_VERSION = 0x0002_0070

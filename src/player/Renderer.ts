@@ -1,5 +1,5 @@
-import type {DecodedFrame, DownscaleLut, PlaybackMode} from '../types'
 import type {CharTerm, RGB} from '@bun-win32/terminal'
+import type {DecodedFrame, DownscaleLut, PlaybackMode} from '../types'
 
 const RAMP = ' .:-=+*#%@'
 const RAMP_CODE = new Int32Array(RAMP.length)
@@ -190,4 +190,4 @@ export function renderFrame(
 	else renderAscii(t, frame.bytes, L)
 }
 
-export {ensureLut, buildLut, UPPER_HALF, RAMP}
+export {buildLut, ensureLut, RAMP, UPPER_HALF}

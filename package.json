@@ -12,7 +12,7 @@
     "dev": "bun run --watch src/index.ts",
     "build": "bun build src/index.ts --outdir dist --target bun && bun run compile",
     "compile": "bun build src/index.ts --outfile dist/tmp.exe --target bun --compile",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "bun check",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
     "format": "prettier --write src/",
@@ -33,11 +33,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@involvex/prettier-config": "^0.0.5",
+    "@involvex/prettier-config": "^0.0.6",
     "@types/bun": "latest",
-    "eslint": "^10.6.0",
-    "prettier": "^3.9.5",
-    "typescript-eslint": "^8.63.0"
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "typescript-eslint": "^8.74.0"
   },
   "engines": {
     "bun": ">=1.1.0"

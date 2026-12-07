@@ -1,6 +1,6 @@
-import {type YouTubeResult} from '../types'
 import {unlinkSync} from 'node:fs'
 import {tmpdir} from 'node:os'
+import {type YouTubeResult} from '../types'
 
 export async function searchYouTube(query: string): Promise<YouTubeResult[]> {
 	const results: YouTubeResult[] = []

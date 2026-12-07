@@ -1,3 +1,5 @@
+import '@bun-win32/core'
+import Mfplat, {MFAudioFormat_PCM, MFMediaType_Audio} from '@bun-win32/mfplat'
 import {
 	CFunction,
 	FFIType,
@@ -6,9 +8,7 @@ import {
 	toArrayBuffer,
 	type Pointer,
 } from 'bun:ffi'
-import Mfplat, {MFMediaType_Audio, MFAudioFormat_PCM} from '@bun-win32/mfplat'
 import type {AudioSource} from '../types'
-import '@bun-win32/core'
 
 const invokers = new Map<string, ReturnType<typeof CFunction>>()
 const IUNKNOWN_RELEASE = 2
