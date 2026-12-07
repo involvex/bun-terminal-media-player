@@ -5,14 +5,15 @@
   "author": "involvex",
   "type": "module",
   "bin": {
-    "btm": "./src/index.ts"
+    "btm": "./src/index.ts",
+    "tmp": "./dist/tmp.exe"
   },
   "scripts": {
     "start": "bun run src/index.ts",
     "dev": "bun run --watch src/index.ts",
     "build": "bun build src/index.ts --outdir dist --target bun && bun run compile",
-    "compile": "bun build src/index.ts --outfile dist/tmp.exe --target bun --compile",
-    "typecheck": "bun check",
+    "compile": "bun compile --no-script src/index.ts --outfile dist/tmp.exe ",
+    "typecheck": "bun check --no-script",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
     "format": "prettier --write src/",
