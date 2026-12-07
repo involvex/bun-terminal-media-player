@@ -1,6 +1,6 @@
 {
   "name": "@involvex/bun-terminal-media-player",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Terminal video player with ASCII art rendering using bun-win32",
   "author": "involvex",
   "type": "module",
